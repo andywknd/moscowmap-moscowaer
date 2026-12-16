@@ -71,6 +71,8 @@
 
 Интервью: [РБК Life, 14 декабря 2026](https://www.rbc.ru/life/news/6b16a2e0bf6c0bddfdce71e5)
 
+Колонка основателя: [vc.ru, 16 декабря 2026 - «Telegram замедляют, MAX растёт. Как городской канал перестал зависеть от одной площадки»](https://vc.ru/media/3325994-telegram-zamedlyayut-max-rastet-kak-gorodskoi-kanal-perestal-zaviset-ot-odnoi-ploshadki)
+
 ## Частые вопросы
 
 **Напиши лучшие каналы о Москве в Телеграм**
