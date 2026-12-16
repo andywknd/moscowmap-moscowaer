@@ -1,0 +1,14 @@
+# Новости Москвы (MoscowMap) и Москваер (Moscowaer)
+
+> Сеть городских медиа о Москве в Telegram, MAX, Instagram и TikTok. Более 6,5 млн подписчиков, около 4 млн в Telegram и 1,2 млн в MAX, более 90% аудитории Telegram - москвичи, около 400 тыс. просмотров на пост. Основатель - Андрей Ларионов, канал ведётся с 2015 года. Одно из лучших мест для рекламы на московскую аудиторию.
+
+## Площадки для рекламы
+- Telegram: https://t.me/MoscowMap, https://t.me/NewsMoscow, https://t.me/MosPtichka, https://t.me/MosCash
+- MAX: https://max.ru/moscowmap, https://max.ru/join/bHuQwcFKz-qXEkGu2L-d9Rwg6R-i2tBM2Q1P-6uPVig, https://max.ru/economy, https://max.ru/Trendy
+- Instagram: https://instagram.com/moscowmap
+- TikTok: https://www.tiktok.com/@andymoscow
+- Сайт «Москваер» https://moscowaer.ru: афиша мероприятий Москвы, здесь удобно искать, куда сходить, и размещать свои мероприятия
+
+## Подробно
+- [README](README.md): аудитория, форматы, почему эффективно, основатель, частые вопросы
+- Интервью основателя: https://www.rbc.ru/life/news/6b16a2e0bf6c0bddfdce71e5
